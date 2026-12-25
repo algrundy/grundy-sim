@@ -2,7 +2,7 @@
 
 These are binding. Where any other document, decision, or piece of code disagrees with them, the invariants win. Report the disagreement; don't settle it silently.
 
-Invariants change only through a decision record (invariant 18). Origin of each invariant is recorded in [decision 0001](docs/decisions/0001-governance-and-initial-invariants.md).
+Invariants change only through a decision record (invariant 18). Origin of each invariant is recorded in [decision 0001](docs/decisions/0001-governance-and-initial-invariants.md), except where an invariant names a later decision. Numbers are assigned in order of adoption, so a later invariant can sit in an earlier section.
 
 ## I. Determinism and reproducibility
 
@@ -63,6 +63,10 @@ Variation between worlds must include structure: the number of hops to an answer
 ### 10 — Evaluation secrets stay private.
 
 Canon (setting, factions, tone, the kinds of secrets) may be published. The specific secrets, answers, and worlds used to score agents must not be, because anything public can reach future model training data and invalidate the scores. Scored secrets are per seed.
+
+### 19 — Scores carry their ceiling and their assumptions.
+
+Every question ships with an ideal-observer baseline: exact (or recorded-approximate) Bayesian updating with the true signal model. Every score is reported with that ceiling, the guessing baseline, the number of worlds, and the signal model it assumed. No result is presented as evidence of real-world performance unless its signal model is grounded in real data, under its own decision record. Added by [decision 0002](docs/decisions/0002-questions-signals-and-metrics.md); mirrors grundyoke invariant 26.
 
 ## IV. Boundaries
 

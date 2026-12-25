@@ -39,3 +39,4 @@ What becomes easier, what becomes harder, what follow-up is required.
 | # | Title | Status |
 |---|---|---|
 | [0001](0001-governance-and-initial-invariants.md) | Governance and initial invariants | Accepted for the directed items; Proposed for the rest |
+| [0002](0002-questions-signals-and-metrics.md) | Questions, signals and metrics | Accepted 2026-12-25 (adds invariant 19) |
