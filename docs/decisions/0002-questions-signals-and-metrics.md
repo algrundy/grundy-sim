@@ -2,8 +2,10 @@
 
 - Status: **Accepted** by the human lead on 2026-12-25, including invariant 19.
 - Date: 2026-12-25
-- Decided by: the human lead. The lead set the direction on 2026-12-25: keep questions, signals and metrics as separate layers, and require a floor of signals per question so that a question can be shown to be measurable. The details below were written by a development agent.
+- Decided by: the human lead. The lead set the direction on 2026-12-25: keep questions, signals and metrics as separate layers, and require a floor of signals per question so that a question can be shown to be measurable. The details were written by a development agent.
+- Subsystems: scoring layer, observers, question and signal definitions in world packs, INVARIANTS.md (invariant 19)
 - Invariants: relies on 02, 03, 04, 05, 06, 10, 16. Adds invariant 19 (decision 6).
+- Builds on / supersedes: 0001. Mirrors grundyoke invariant 26 (decision 0026).
 
 ## Context
 
@@ -85,7 +87,7 @@ Added to INVARIANTS.md, section III:
 
 This mirrors grundyoke invariant 26, "Statistical claims carry their model."
 
-## Alternatives considered
+## Alternatives
 
 - **A count-only floor of signals.** Simple, but ten noise signals would pass. Rejected as sufficient on its own. The count stays because it guarantees variety. The ceiling test (decision 3) proves measurability.
 - **The ceiling test without a floor.** It proves a question is measurable, but a question with one strong signal could pass while testing nothing about red herrings or noise. Rejected: both are required.
@@ -113,3 +115,5 @@ This mirrors grundyoke invariant 26, "Statistical claims carry their model."
 ## Acceptance
 
 Accepted by the human lead on 2026-12-25, including invariant 19. The lead noted that the invariant also serves HBCUT lore and the ARG-style elements (steganography among them): each puzzle's detectability can be measured against an ideal observer, and one observer implementation serves many generated runs.
+
+Reconfirmed by the lead on 2026-12-26.

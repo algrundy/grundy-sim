@@ -1,9 +1,11 @@
 # 0001 — Governance and initial invariants
 
-- Status: **Accepted** for the items under "Directed by the human lead". **Proposed** for the items under "Fleshed out by the development agent".
+- Status: **Accepted** in full by the human lead on 2026-12-26. The directed items were accepted on 2026-12-24.
 - Date: 2026-12-24
-- Decided by: the human lead, for the directed items. Pending for the rest.
+- Decided by: the human lead. The items under "Fleshed out by the development agent" were written by a development agent and accepted with the rest.
+- Subsystems: INVARIANTS.md, AGENTS.md, CONTRIBUTING.md, README.md, `docs/decisions/`
 - Invariants: all (this record establishes them)
+- Builds on / supersedes: — (first record). Mirrors grundyoke's development invariants and decision structure (grundyoke 0017, 0021).
 
 ## Context
 
@@ -31,7 +33,7 @@ grundyoke's experience is that work goes smoothly when it starts from invariants
 11. CONTRIBUTING.md defines the threshold for needing a decision record, adapted to grundy-sim (adds: introducing non-determinism, hard-coding, raising the hardware floor).
 12. The GitLab template README is replaced with a short project README.
 
-## Alternatives considered
+## Alternatives
 
 - **Reference grundyoke's documents instead of copying them.** Fewer files, but contributors to grundy-sim would need to read another repository's rules and translate them. Rejected: each repository states its own rules; shared ones are mirrored and say so.
 - **Strict determinism everywhere, including inference.** Impossible for most model servers, and it would hide exactly the variation the experiments measure. Rejected in favour of declared, isolated, recorded exceptions.
@@ -54,3 +56,7 @@ grundyoke's experience is that work goes smoothly when it starts from invariants
 - 0004: Real grundyoke tools against generated data, versus stub tools.
 - 0005: Trace and manifest formats, building on grundyoke 0010's schema.
 - 0006: Implementation language (Rust recommended, to share format types with grundyoke) and the first world family.
+
+## Acceptance
+
+Accepted in full by the lead on 2026-12-26. The suggested follow-up records under Consequences are replaced by the list in [0004](0004-grisby-first-world-social-mechanisms.md).
