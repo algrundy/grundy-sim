@@ -91,6 +91,8 @@ Each slice runs end to end and produces a score (invariant 17).
 
 The fertilizer-rumor pipeline in section 2 is slice 4. Slices 1–3 need no social simulation, so they come first and give results early.
 
+The milestone-by-milestone version of slices 1–2, with what's scaffolded and what you write, is the [happy-path roadmap](happy-path-roadmap.md).
+
 ---
 
 ## 6. What you'll need to learn along the way

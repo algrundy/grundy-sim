@@ -2,7 +2,21 @@
 
 Simulation environment for [grundyoke](https://gitlab.com/algrundy/grundyoke). grundy-sim generates synthetic investigation worlds with planted ground truth, runs agents against them, and writes traces and scores that grundyoke reads.
 
-**Status:** no code yet. The project is being designed decisions first.
+**Status:** milestone M1 of the [happy-path roadmap](docs/research/happy-path-roadmap.md). The workspace exists with its first two crates; nothing simulates yet. The project is designed decisions first.
+
+## Build
+
+```sh
+cargo test          # all crates
+cargo clippy --all-targets
+```
+
+| Crate | Directory | Contents |
+|---|---|---|
+| `proto` | `crates/proto` | The contracts (decision 0007). So far: the record envelope. |
+| `sim-core` | `crates/core` | Deterministic RNG, `Pmf` (beliefs), simulated time. Moved in from smallinv. |
+
+More crates arrive with the milestones that need them (decision 0006).
 
 ## Orientation
 

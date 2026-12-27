@@ -1,0 +1,12 @@
+[package]
+name = "proto"
+description = "grundy-sim contracts: the records that cross between the simulator, adapters and sinks (decision 0007)"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+serde.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
